@@ -1,0 +1,184 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080d19;
+  color: white;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 8%;
+  background: #0b1220;
+  border-bottom: 1px solid #263851;
+}
+
+header span {
+  color: #39baff;
+}
+
+#navStatus {
+  color: #39baff;
+  font-size: 14px;
+}
+
+main {
+  max-width: 520px;
+  margin: 65px auto;
+  padding: 20px;
+}
+
+.auth-box,
+.dashboard {
+  background: #101b2d;
+  padding: 35px;
+  border: 1px solid #263851;
+  border-radius: 16px;
+}
+
+h1 {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  color: #aab7ca;
+  margin-bottom: 25px;
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.tabs button {
+  flex: 1;
+  background: #1a2940;
+  color: white;
+}
+
+.tabs button.active {
+  background: #159ce0;
+}
+
+label {
+  display: block;
+  margin: 18px 0 8px;
+  color: #cbd5e1;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  background: #080d19;
+  border: 1px solid #34445d;
+  border-radius: 8px;
+  color: white;
+  outline: none;
+}
+
+input:focus {
+  border-color: #39baff;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 13px;
+  cursor: pointer;
+  color: white;
+  font-size: 15px;
+}
+
+.primary {
+  width: 100%;
+  background: #159ce0;
+  margin-top: 25px;
+}
+
+.logout {
+  background: #b83d4b;
+  margin-top: 25px;
+}
+
+button:hover {
+  filter: brightness(1.15);
+}
+
+#statusMessage {
+  color: #39baff;
+  margin-top: 20px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.dashboard {
+  text-align: center;
+}
+
+.dashboard p {
+  color: #aab7ca;
+  margin-top: 12px;
+}
+
+.tag {
+  color: #39baff !important;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+
+.dashboard h1 span {
+  color: #39baff;
+}
+
+.profile-card {
+  margin-top: 30px;
+  padding: 22px;
+  text-align: left;
+  background: #080d19;
+  border-radius: 12px;
+  overflow-wrap: anywhere;
+}
+
+.profile-card h2 {
+  margin-bottom: 15px;
+}
+
+#userId {
+  color: #39baff;
+  overflow-wrap: anywhere;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #78869c;
+}
+
+@media (max-width: 550px) {
+  header {
+    padding: 20px;
+  }
+
+  main {
+    margin-top: 35px;
+  }
+
+  .auth-box,
+  .dashboard {
+    padding: 23px;
+  }
+}
